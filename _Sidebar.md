@@ -1,5 +1,7 @@
 ### 프로젝트 설명
 - [UI/UX](https://xd.adobe.com/view/c1915f24-939c-4389-8eea-b24e6f6f472a-94c2/grid)
+- [커밋 컨벤션](https://github.com/42openproject/whatdidyoueat/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [코딩 컨벤션]
 
 ### 회의록
 - 1단계
