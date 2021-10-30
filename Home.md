@@ -9,6 +9,8 @@
 - HTML
 - CSS
 - JavaScript
+- React
+  - react-router-dom
 
 # 백엔드
 
