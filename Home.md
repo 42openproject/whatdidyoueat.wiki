@@ -21,6 +21,7 @@
 ## React
 - [react-router-dom](https://github.com/42openproject/whatdidyoueat/wiki/react-router-dom)
 - [reacit-icons](https://react-icons.github.io/react-icons)
+- [Socket.IO]()
 
 # 백엔드
 
