@@ -5,6 +5,7 @@
 - UML
 - UI/UX
 - ERD
+- Schema design
 
 # 프론트엔드
 
