@@ -1,1 +1,14 @@
-무엇을 채워 넣어야 할까?
+# 기획
+
+- UML
+- UI/UX
+- ERD
+
+# 프론트엔드
+
+# 백엔드
+
+- AWS EC2
+
+# 문서
+- [참고할만한 프로젝트 링크](https://github.com/42openproject/whatdidyoueat/wiki/%EB%8F%84%EC%9B%80%EB%90%98%EB%8A%94-%EB%A7%81%ED%81%AC)
