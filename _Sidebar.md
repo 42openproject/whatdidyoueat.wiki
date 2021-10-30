@@ -6,17 +6,17 @@
 
 ### 회의록
 - 1단계
-  - [1번째 회의]()
-  - [2번째 회의]()
-  - [3번째 회의]()
-  - [4번째 회의]()
-  - [5번째 회의]()
-  - [6번째 회의]()
-  - [7번째 회의]()
-  - [8번째 회의]()
-  - [9번째 회의]()
+  - [1번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/1%EB%8B%A8%EA%B3%84-1%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
+  - [2번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/1%EB%8B%A8%EA%B3%84-2%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
+  - [3번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/1%EB%8B%A8%EA%B3%84-3%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
+  - [4번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/1%EB%8B%A8%EA%B3%84-4%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
+  - [5번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/1%EB%8B%A8%EA%B3%84-5%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
+  - [6번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/1%EB%8B%A8%EA%B3%84-6%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
+  - [7번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/1%EB%8B%A8%EA%B3%84-7%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
+  - [8번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/1%EB%8B%A8%EA%B3%84-8%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
+  - [9번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/1%EB%8B%A8%EA%B3%84-9%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
 - 2단계
-  - [1번째 회의]()
+  - [1번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/2%EB%8B%A8%EA%B3%84-1%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
 - 3단계
 
 ### 멘토링
