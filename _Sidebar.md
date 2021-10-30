@@ -29,8 +29,8 @@
   - [6번째 멘토링]()
 - 정윤원 멘토님
   - [1번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98---1%EC%B0%A8)
-  - [2번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98---1%EC%B0%A8)
-  - [3번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98---1%EC%B0%A8)
-  - [4번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98---1%EC%B0%A8)
+  - [2번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98---2%EC%B0%A8)
+  - [3번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98---3%EC%B0%A8)
+  - [4번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98---4%EC%B0%A8)
 ### 문서
 - [참고할 만한 프로젝트 링크](https://github.com/42openproject/whatdidyoueat/wiki/%EB%8F%84%EC%9B%80%EB%90%98%EB%8A%94-%EB%A7%81%ED%81%AC)
