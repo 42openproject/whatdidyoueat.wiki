@@ -15,7 +15,7 @@
 ## JavaScript
 ## React
 - [react-router-dom](https://github.com/42openproject/whatdidyoueat/wiki/react-router-dom)
-- [reacit-icons](https://react-icons.github.io/react-icons/search?q=fiplus)
+- [reacit-icons](https://react-icons.github.io/react-icons)
 
 # 백엔드
 
