@@ -6,6 +6,11 @@
 - UI/UX
 - ERD
 - [Schema design](https://github.com/42openproject/whatdidyoueat/wiki/Schema-Design)
+- Jira
+- kanban
+- scrum
+- git
+- github
 
 # 프론트엔드
 
