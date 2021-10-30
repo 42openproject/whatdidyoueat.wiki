@@ -5,7 +5,7 @@
 - UML
 - UI/UX
 - ERD
-- Schema design
+- [Schema design](https://github.com/42openproject/whatdidyoueat/wiki/Schema-Design)
 
 # 프론트엔드
 
