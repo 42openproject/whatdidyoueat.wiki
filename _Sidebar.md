@@ -13,4 +13,4 @@
 - 허광남 멘토님
 
 ### 문서
-- [참고할만한 프로젝트 링크](https://github.com/42openproject/whatdidyoueat/wiki/%EB%8F%84%EC%9B%80%EB%90%98%EB%8A%94-%EB%A7%81%ED%81%AC)
+- [참고할 만한 프로젝트 링크](https://github.com/42openproject/whatdidyoueat/wiki/%EB%8F%84%EC%9B%80%EB%90%98%EB%8A%94-%EB%A7%81%ED%81%AC)
