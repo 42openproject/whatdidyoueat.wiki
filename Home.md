@@ -22,7 +22,6 @@
 - [react-router-dom](https://github.com/42openproject/whatdidyoueat/wiki/react-router-dom)
 - [reacit-icons](https://react-icons.github.io/react-icons)
 - [Socket.IO]()
-- 웹소켓
 
 # 백엔드
 
@@ -32,3 +31,6 @@
 - AWS Route53
 - AWS S3
 - CloudFront
+
+# 기타
+- 웹소켓
