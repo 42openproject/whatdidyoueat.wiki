@@ -19,7 +19,6 @@
 - 2단계
   - [1번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/2%EB%8B%A8%EA%B3%84-1%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
   - [2번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/2%EB%8B%A8%EA%B3%84-2%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
-- 3단계
 
 ### 멘토링
 - 허광남 멘토님
