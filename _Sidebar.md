@@ -1,9 +1,10 @@
 ### 프로젝트 설명
-- [팀 문화]()
+- [기획서]()
 - [UI/UX](https://xd.adobe.com/view/c1915f24-939c-4389-8eea-b24e6f6f472a-94c2/grid)
+- [개발 단계](https://github.com/42openproject/whatdidyoueat/wiki/%EA%B0%9C%EB%B0%9C-%EB%8B%A8%EA%B3%84)
 - [커밋 컨벤션](https://github.com/42openproject/whatdidyoueat/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코딩 컨벤션](https://github.com/42openproject/whatdidyoueat/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [개발 단계](https://github.com/42openproject/whatdidyoueat/wiki/%EA%B0%9C%EB%B0%9C-%EB%8B%A8%EA%B3%84)
+- [팀 문화]()
 
 ### 회의록
 - 1단계
