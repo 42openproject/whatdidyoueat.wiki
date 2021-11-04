@@ -37,4 +37,4 @@
   - [3번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98-3)
   - [4번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98-4)
 ### 문서
-- [참고할 만한 프로젝트 링크](https://github.com/42openproject/whatdidyoueat/wiki/%EC%B0%B8%EA%B3%A0%ED%95%A0-%EB%A7%8C%ED%95%9C-%EC%82%AC%EC%9D%B4%ED%8A%B8)
+- [참고할 만한 사이트 링크](https://github.com/42openproject/whatdidyoueat/wiki/%EC%B0%B8%EA%B3%A0%ED%95%A0-%EB%A7%8C%ED%95%9C-%EC%82%AC%EC%9D%B4%ED%8A%B8)
