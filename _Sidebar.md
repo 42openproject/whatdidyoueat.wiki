@@ -22,19 +22,6 @@
   - [2번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/2%EB%8B%A8%EA%B3%84-2%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
 
 ### 멘토링
-- 허광남 멘토님
-  - [1번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%ED%97%88%EA%B4%91%EB%82%A8-%EB%A9%98%ED%86%A0%EB%8B%98-1)
-  - [2번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%ED%97%88%EA%B4%91%EB%82%A8-%EB%A9%98%ED%86%A0%EB%8B%98-2)
-  - [3번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%ED%97%88%EA%B4%91%EB%82%A8-%EB%A9%98%ED%86%A0%EB%8B%98-3)
-  - [4번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%ED%97%88%EA%B4%91%EB%82%A8-%EB%A9%98%ED%86%A0%EB%8B%98-4)
-  - [5번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%ED%97%88%EA%B4%91%EB%82%A8-%EB%A9%98%ED%86%A0%EB%8B%98-5)
-  - [6번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%ED%97%88%EA%B4%91%EB%82%A8-%EB%A9%98%ED%86%A0%EB%8B%98-6)
-  - [7번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%ED%97%88%EA%B4%91%EB%82%A8-%EB%A9%98%ED%86%A0%EB%8B%98-7)
-
-- 정윤원 멘토님
-  - [1번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98-1)
-  - [2번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98-2)
-  - [3번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98-3)
-  - [4번째 멘토링](https://github.com/42openproject/whatdidyoueat/wiki/%EC%A0%95%EC%9C%A4%EC%9B%90-%EB%A9%98%ED%86%A0%EB%8B%98-4)
+- [멘토링 기록](https://github.com/42openproject/whatdidyoueat/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EA%B8%B0%EB%A1%9D)
 ### 문서
 - [참고할 만한 사이트 링크](https://github.com/42openproject/whatdidyoueat/wiki/%EC%B0%B8%EA%B3%A0%ED%95%A0-%EB%A7%8C%ED%95%9C-%EC%82%AC%EC%9D%B4%ED%8A%B8)
