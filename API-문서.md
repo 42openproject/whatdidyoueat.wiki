@@ -14,7 +14,7 @@
 
 ## Google Oauth 로그인
 
-/login/google
+`/login/google`
 
 ### post
 
@@ -44,7 +44,7 @@
 
 ## 사용자 닉네임
 
-/users/nickname
+`/users/nickname`
 
 ### post
 
@@ -94,7 +94,7 @@
 
 ## 사용자 포스트
 
-posts/:id
+`posts/:id`
 
 ### get
 
@@ -128,7 +128,7 @@ posts/:id
 
 ## 달력 표시
 
-calender/:id
+`calender/:id`
 
 ### get
 
@@ -155,7 +155,7 @@ calender/:id
 
 ## 팔로잉 목록 불러오기
 
-/following/main
+`/following/main`
 
 ### get
 
@@ -177,7 +177,7 @@ calender/:id
 
 ## 포스트 타이틀 불러오기
 
-/
+`/`
 
 ### get
 
