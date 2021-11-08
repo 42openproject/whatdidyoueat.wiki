@@ -3,11 +3,11 @@
 ```json
 {
   "header":  {
-    "Authorization": "str" // 임시로 특정문자열 'wheat'
+    "Authorization": "str"
   }
 }
 ```
-
+ // 임시로 특정문자열 'wheat'
 
 
 # 0. 로그인 페이지
@@ -102,7 +102,7 @@ posts/:id
 
 ```json
 {
-	"date": "yyyy-mm-dd",
+  "date": "yyyy-mm-dd",
 }
 ```
 
@@ -110,13 +110,13 @@ posts/:id
 
 ```json
 {
-	"success": "bool",
+  "success": "bool",
   "data": [
     {
-      createdAt: "str",
-      imageUrl: "str",
-      textContent: "str",
-      tagArr: "str"
+      "createdAt": "str",
+      "imageUrl": "str",
+      "textContent": "str",
+      "tagArr": "str"
     },
     {
       ...
