@@ -22,8 +22,8 @@
 
 ```json
 {
-	googleId: "str",
-  email: "str"
+  "googleId": "str",
+  "email": "str"
 }
 ```
 
@@ -52,8 +52,8 @@
 
 ```json
 {
-  nickname: "str",
-  googleId: "str"
+  "nickname": "str",
+  "googleId": "str"
 }
 ```
 
@@ -72,7 +72,7 @@
 
 ```json
 {
-  googleId: "str"
+  "googleId": "str"
 }
 ```
 
