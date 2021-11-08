@@ -9,6 +9,7 @@
 - [코딩 컨벤션](https://github.com/42openproject/whatdidyoueat/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [팀 문화]()
 - [깔끔하고 효율적인 문서화를 위한 문서](https://github.com/42openproject/whatdidyoueat/wiki/%EA%B9%94%EB%81%94%ED%95%98%EA%B3%A0-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EB%AC%B8%EC%84%9C%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%B8%EC%84%9C---github-wiki)
+- [API](https://github.com/42openproject/whatdidyoueat/wiki/API-%EB%AC%B8%EC%84%9C)
 
 ### 회의록
 - 1단계
