@@ -1,20 +1,24 @@
-### header
+- header
 
 ```json
 {
   "header":  {
-    "Authorization": "str"
+    "Authorization": "str" // 임시로 특정문자열 'wheat'
   }
 }
 ```
- // 임시로 특정문자열 'wheat'
+
+- googleId
+
+토큰 구현 후에는 유저 식별은 헤더 토큰으로 진행하도록 수정해야 함
+
 
 
 # 0. 로그인 페이지
 
 ## Google Oauth 로그인
 
-`/login/google`
+/login/google
 
 ### post
 
@@ -44,7 +48,7 @@
 
 ## 사용자 닉네임
 
-`/users/nickname`
+/users/nickname
 
 ### post
 
@@ -56,7 +60,6 @@
   "googleId": "str"
 }
 ```
-
 - response
 
 ```json
@@ -94,7 +97,7 @@
 
 ## 사용자 포스트
 
-`/posts/:id`
+posts/:id
 
 ### get
 
@@ -128,7 +131,7 @@
 
 ## 달력 표시
 
-`/calendar/:id`
+calender/:id
 
 ### get
 
@@ -155,7 +158,7 @@
 
 ## 팔로잉 목록 불러오기
 
-`/following/main`
+/follow/main
 
 ### get
 
@@ -163,7 +166,7 @@
 
 ```json
 {
-  
+  "googleId": "string"
 }
 ```
 
@@ -171,29 +174,45 @@
 
 ```json
 {
-  
+  "success": "bool",
+  "data": {
+    "userList": [
+      {
+        "userNickname": "str",
+        "today": "bool"
+      },
+      {
+        ...
+      }
+    ]
+  },
+  "message": "str"
 }
 ```
 
 ## 포스트 타이틀 불러오기
 
-`/`
+/title/:id
 
 ### get
 
 - parameters
 
-```
+```json
 {
-
+  "date": "date"
 }
 ```
 
 - response
 
-```
+```json
 {
-
+  "success": "bool",
+  "data": {
+    "title": "str"
+  },
+  "message": "str"
 }
 ```
 
@@ -201,17 +220,19 @@
 
 - parameters
 
-````
+````json
 {
-
+  "googleId": "str",
+  "title": "str"
 }
 ````
 
 - response
 
-```
+```json
 {
-
+  "success": "bool",
+  "message": "str"
 }
 ```
 
@@ -219,45 +240,121 @@
 
 # 3. 포스트 페이지
 
-## 사진 업로드
-
-### post
-
-- parameters
-
-```json
-{
-  
-}
-```
-
-- response
-
-```
-{
-
-}
-```
-
-
-
 ## 포스트 업로드
 
+/posts
+
 ### post
 
 - parameters
 
 ```json
 {
-  
+  "googleId": "str",
+  "Photo": "FormData",
+  "textContent": "str",
+  "tagArr": ["str", "..."]
 }
 ```
 
 - response
 
-```
+```json
 {
-
+  "success": "bool",
+  "message": "str"
 }
 ```
+
+# 4. 검색 페이지
+
+## 둘러보기
+
+/explore
+
+### get
+
+- parameters
+
+```json
+{
+}
+```
+
+- response
+
+```json
+{
+  "success": "bool",
+  "data": {
+    "posts": [
+      {
+        "posts 줄줄이": "latest 순"
+      },
+      {
+        ...
+      }
+    ]
+  },
+  "message": "str"
+}
+```
+
+
+
+# 5. 프로필 페이지
+
+## 팔로잉/팔로워 숫자 불러오기
+
+/follow/count/:id
+
+### get
+
+- parameters
+
+```json
+{
+}
+```
+
+- response
+
+```json
+{
+  "success": "bool",
+  "data": {
+    "following": "number",
+    "follower": "number"
+  },
+  "message": "str"
+}
+```
+
+
+
+## 유저 대표 태그 불러오기
+
+/users/:id/tag
+
+### get
+
+- parameters
+
+```json
+{
+}
+```
+
+- response
+
+```json
+{
+  "success": "bool",
+  "data": {
+    "tagArr": ["str", "..."]
+  },
+  "message": "str"
+}
+```
+
 
