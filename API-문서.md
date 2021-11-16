@@ -97,7 +97,7 @@
 
 ## 사용자 포스트
 
-posts/:id
+/posts/:id
 
 ### get
 
@@ -131,7 +131,7 @@ posts/:id
 
 ## 달력 표시
 
-calender/:id
+/calender/:id
 
 ### get
 
