@@ -10,4 +10,4 @@
 - [깔끔하고 효율적인 문서화를 위한 문서](https://github.com/42openproject/whatdidyoueat/wiki/%EA%B9%94%EB%81%94%ED%95%98%EA%B3%A0-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EB%AC%B8%EC%84%9C%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%B8%EC%84%9C---github-wiki)
 - [API](https://github.com/42openproject/whatdidyoueat/wiki/API-%EB%AC%B8%EC%84%9C)
 - [참고할 만한 사이트 링크](https://github.com/42openproject/whatdidyoueat/wiki/%EC%B0%B8%EA%B3%A0%ED%95%A0-%EB%A7%8C%ED%95%9C-%EC%82%AC%EC%9D%B4%ED%8A%B8)
-- [AWS EC2]()
+- [AWS EC2 사용법]()
