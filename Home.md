@@ -18,8 +18,9 @@
   - [4번째 회의](https://github.com/42openproject/whatdidyoueat/wiki/2%EB%8B%A8%EA%B3%84-4%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98)
 
 # 멘토링
+
 - [멘토링 기록](https://github.com/42openproject/whatdidyoueat/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EA%B8%B0%EB%A1%9D)
 
-# Node.js
+# 문서화
 
 - [nvm, Node Version Manager](https://github.com/42openproject/whatdidyoueat/wiki/nvm,-Node-Version-Manager)
