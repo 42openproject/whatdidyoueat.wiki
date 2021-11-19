@@ -24,4 +24,5 @@
 # 문서화
 
 - [nvm, Node Version Manager](https://github.com/42openproject/whatdidyoueat/wiki/nvm,-Node-Version-Manager)
-- [프론트엔드 배포 방법](https://github.com/42openproject/whatdidyoueat/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%B0%B0%ED%8F%AC%EB%B0%A9%EB%B2%95)
+- [React를 AWS로 배포하는법
+](https://github.com/42openproject/whatdidyoueat/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%B0%B0%ED%8F%AC%EB%B0%A9%EB%B2%95)
