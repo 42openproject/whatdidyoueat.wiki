@@ -192,7 +192,7 @@
 
 ## 포스트 타이틀 불러오기
 
-/title/:id
+/titles/:id
 
 ### get
 
