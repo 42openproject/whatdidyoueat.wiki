@@ -36,6 +36,9 @@
 ```json
 {
   "success": "bool",
+  "data": {
+    "isSigned": "bool"
+  }
   "message": "str"
 }
 ```
