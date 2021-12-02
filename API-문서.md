@@ -245,7 +245,7 @@
 
 ## 포스트 업로드
 
-/posts
+/posts/:id
 
 ### post
 
