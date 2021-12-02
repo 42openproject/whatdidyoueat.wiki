@@ -335,7 +335,7 @@
 
 
 
-## 유저 대표 태그 불러오기
+## 유저 대표 태그
 
 /users/:id/tag
 
@@ -360,4 +360,66 @@
 }
 ```
 
+### post? delete?
 
+- parameters
+
+```json
+{
+  "googleId": "str",
+  "tag": "str"
+}
+```
+
+- response
+
+```json
+{
+  "success": "bool",
+  "message": "str"
+}
+```
+
+## 유저 프로필사진
+
+/users/:id/profileImg
+
+### get
+
+- parameters
+
+```json
+{
+}
+```
+
+- response
+
+```json
+{
+  "success": "bool",
+  "data": {
+    "imgUrl": "str"
+  },
+  "message": "str"
+}
+```
+### post
+
+- parameters
+
+```json
+{
+  "googleId": "str",
+  "imgUrl": "str"
+}
+```
+
+- response
+
+```json
+{
+  "success": "bool",
+  "message": "str"
+}
+```
