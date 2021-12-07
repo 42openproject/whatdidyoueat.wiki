@@ -16,7 +16,7 @@
 
 # 0. 로그인 페이지
 
-## Google Oauth 로그인
+## 🟢🟡🔴Google Oauth 로그인
 
 /login/google
 
