@@ -12,15 +12,15 @@
 
 토큰 구현 후에는 유저 식별은 헤더 토큰으로 진행하도록 수정해야 함
 
-
+🟢🟡🔴
 
 # 0. 로그인 페이지
 
-## 🟢🟡🔴Google Oauth 로그인
+## Google Oauth 로그인
 
 /login/google
 
-### post
+### 🟢post
 
 - parameters
 
@@ -53,7 +53,7 @@
 
 /users/nickname
 
-### post
+### 🟢post
 
 - parameters 
 
@@ -72,7 +72,7 @@
 }
 ```
 
-### get
+### 🟢get
 
 - parameters
 
@@ -98,7 +98,7 @@
 
 # 2. 메인 페이지
 
-## 사용자 포스트
+## 🟢사용자 포스트
 
 /posts/:id
 
@@ -136,7 +136,7 @@
 
 /calender/:id
 
-### get
+### 🔴get
 
 - parameters
 
@@ -163,7 +163,7 @@
 
 /follow/main
 
-### get
+### 🔴get
 
 - parameters
 
@@ -197,7 +197,7 @@
 
 /titles/:id
 
-### get
+### 🟡get
 
 - parameters
 
@@ -219,7 +219,7 @@
 }
 ```
 
-### post
+### 🟡post
 
 - parameters
 
@@ -243,7 +243,7 @@
 
 # 3. 포스트 페이지
 
-## 포스트 업로드
+## 🟢포스트 업로드
 
 /posts/:id
 
@@ -275,7 +275,7 @@
 
 /explore
 
-### get
+### 🔴get
 
 - parameters
 
@@ -311,7 +311,7 @@
 
 /follow/count/:id
 
-### get
+### 🔴get
 
 - parameters
 
@@ -339,7 +339,7 @@
 
 /users/:id/tag
 
-### get
+### 🔴get
 
 - parameters
 
@@ -360,7 +360,7 @@
 }
 ```
 
-### post? delete?
+### 🔴post
 
 - parameters
 
@@ -384,7 +384,7 @@
 
 /users/:id/profileImg
 
-### get
+### 🔴get
 
 - parameters
 
@@ -404,7 +404,7 @@
   "message": "str"
 }
 ```
-### post
+### 🔴post
 
 - parameters
 
