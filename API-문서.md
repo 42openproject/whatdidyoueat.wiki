@@ -152,9 +152,10 @@
 ```json
 {
   "success": "bool",
-  "data": [
-    1,2,3,4,5
-  ],
+  "data": {
+    "date" : [1,2,3,4,5],
+    "startedAt" : "2020-00-00",
+  },
   "message": "str"
 }
 ```
