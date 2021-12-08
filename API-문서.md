@@ -390,7 +390,7 @@
 
 /users/:id/profileImg
 
-### 🔴get
+### 🟢get
 
 - parameters
 
@@ -410,7 +410,7 @@
   "message": "str"
 }
 ```
-### 🔴post
+### 🟢post
 
 - parameters
 
