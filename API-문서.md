@@ -421,6 +421,9 @@
 ```json
 {
   "success": "bool",
+  "data": {
+    "imgUrl": "str"
+  }
   "message": "str"
 }
 ```
