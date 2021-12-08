@@ -291,9 +291,14 @@
 {
   "success": "bool",
   "data": {
-    "posts": [
+    "posts": [ //latest 순
       {
-        "posts 줄줄이": "latest 순"
+        "userId": "str",
+        "userPostTitle": "str",
+        "createdAt": "str",
+        "imageUrl": "str",
+        "textContent": "str",
+        "tagArr": "str"
       },
       {
         ...
