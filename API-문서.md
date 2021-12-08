@@ -293,7 +293,7 @@
   "data": {
     "posts": [ //latest 순
       {
-        "userId": "str",
+        "nickname": "str",
         "userPostTitle": "str",
         "createdAt": "str",
         "imageUrl": "str",
