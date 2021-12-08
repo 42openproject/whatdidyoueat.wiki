@@ -198,7 +198,7 @@
 
 /titles/:id
 
-### 🟡get
+### 🟢get
 
 - parameters
 
@@ -220,7 +220,7 @@
 }
 ```
 
-### 🟡post
+### 🟢post
 
 - parameters
 
