@@ -136,7 +136,7 @@
 
 /calendar/:id
 
-### 🔴get
+### 🟢get
 
 - parameters
 
