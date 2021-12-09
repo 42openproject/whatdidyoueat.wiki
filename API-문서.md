@@ -134,7 +134,7 @@
 
 ## 달력 표시
 
-/calender/:id
+/calendar/:id
 
 ### 🔴get
 
