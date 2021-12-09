@@ -98,7 +98,7 @@
 
 # 2. 메인 페이지
 
-## 🟢사용자 포스트
+## 🟡사용자 포스트
 
 /posts/:id
 
@@ -244,7 +244,7 @@
 
 # 3. 포스트 페이지
 
-## 🟢포스트 업로드
+## 🟡포스트 업로드
 
 /posts/:id
 
@@ -256,7 +256,7 @@
 {
   "googleId": "str",
   "textContent": "str",
-  "imgUrl: "str",
+  "imgUrl": "str",
   "tagArr": ["str", "..."]
 }
 ```
@@ -274,7 +274,7 @@
 
 /posts/:id/postsImg
 
-### 🟢post
+### 🟡post
 
 - parameters
 
