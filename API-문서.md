@@ -270,33 +270,6 @@
 }
 ```
 
-## 포스트 사진
-
-/posts/:id/postsImg
-
-### 🟡post
-
-- parameters
-
-```json
-{
-  "googleId": "str",
-  "imgUrl": "str"
-}
-```
-
-- response
-
-```json
-{
-  "success": "bool",
-  "data": {
-    "imgUrl": "str"
-  }
-  "message": "str"
-}
-```
-
 # 4. 검색 페이지
 
 ## 둘러보기
