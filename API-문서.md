@@ -255,8 +255,8 @@
 ```json
 {
   "googleId": "str",
-  "Photo": "FormData",
   "textContent": "str",
+  "imgUrl: "str",
   "tagArr": ["str", "..."]
 }
 ```
@@ -266,6 +266,33 @@
 ```json
 {
   "success": "bool",
+  "message": "str"
+}
+```
+
+## 포스트 사진
+
+/posts/:id/postsImg
+
+### 🟢post
+
+- parameters
+
+```json
+{
+  "googleId": "str",
+  "imgUrl": "str"
+}
+```
+
+- response
+
+```json
+{
+  "success": "bool",
+  "data": {
+    "imgUrl": "str"
+  }
   "message": "str"
 }
 ```
