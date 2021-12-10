@@ -391,6 +391,8 @@
 }
 ```
 
+/users/:id/tag/:tagId
+
 ### 🟢delete
 
 - parameters
