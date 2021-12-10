@@ -345,7 +345,7 @@
 
 /users/:id/tag
 
-### 🔴get
+### 🟢get
 
 - parameters
 
@@ -360,13 +360,18 @@
 {
   "success": "bool",
   "data": {
-    "tagArr": ["str", "..."]
+    "tagArr": [{
+        "tagName": "다이어트",
+        "tagId" : 1,
+      },
+      ...
+    ]
   },
   "message": "str"
 }
 ```
 
-### 🔴post
+### 🟢post
 
 - parameters
 
