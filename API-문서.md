@@ -391,6 +391,26 @@
 }
 ```
 
+### 🟢delete
+
+- parameters
+
+```json
+{
+  "googleId": "str",
+  "tagId": "str"
+}
+```
+
+- response
+
+```json
+{
+  "success": "bool",
+  "message": "str"
+}
+```
+
 ## 유저 프로필사진
 
 /users/:id/profileImg
