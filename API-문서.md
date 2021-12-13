@@ -256,7 +256,6 @@
 {
   "googleId": "str",
   "textContent": "str",
-  "imgUrl": "str",
   "tagArr": ["str", "..."]
 }
 ```
