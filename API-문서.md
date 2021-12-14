@@ -94,7 +94,26 @@
 }
 ```
 
+## 사용자 닉네임 중복 확인
 
+/users/nickname/check
+
+### 🟢get
+
+- parameters 
+
+```json
+
+```
+- response
+
+```json
+{
+  "success": "bool",
+  "duplicate": "bool",
+  "message": str
+}
+```
 
 # 2. 메인 페이지
 
