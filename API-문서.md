@@ -98,7 +98,7 @@
 
 /users/nickname/check
 
-### 🟢get
+### 🟢🟡🔴get
 
 - parameters 
 
@@ -117,7 +117,7 @@
 
 # 2. 메인 페이지
 
-## 🟡사용자 포스트
+## 🟢사용자 포스트
 
 /posts/:id
 
@@ -183,7 +183,7 @@
 
 /follow/main
 
-### 🔴get
+### 🟢🟡🔴get
 
 - parameters
 
@@ -263,7 +263,7 @@
 
 # 3. 포스트 페이지
 
-## 🟡포스트 업로드
+## 🟢포스트 업로드
 
 /posts/:id
 
@@ -294,7 +294,7 @@
 
 /explore
 
-### 🔴get
+### 🟢🟡🔴get
 
 - parameters
 
@@ -335,7 +335,7 @@
 
 /follow/count/:id
 
-### 🔴get
+### 🟢🟡🔴get
 
 - parameters
 
