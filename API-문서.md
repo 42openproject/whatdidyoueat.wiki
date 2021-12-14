@@ -96,14 +96,15 @@
 
 ## 사용자 닉네임 중복 확인
 
-/users/nickname/check
+/users/nickname/check/:id
 
 ### 🟢🟡🔴get
 
 - parameters 
 
 ```json
-
+{
+}
 ```
 - response
 
