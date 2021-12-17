@@ -1,0 +1,1 @@
+https://github.com/kenu/okvote/issues?q=is%3Aissue+is%3Aclosed+sentry
