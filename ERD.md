@@ -1,1 +1,1 @@
-![ERD](https://github.com/42openproject/whatdidyoueat/blob/dev/Wiki/ERD.png?raw=true)
+![ERD](https://github.com/42openproject/whatdidyoueat/blob/dev/Wiki/ERD_2.png?raw=true)
