@@ -18,6 +18,10 @@
 
 - [멘토링 기록](https://github.com/42openproject/whatdidyoueat/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EA%B8%B0%EB%A1%9D)
 
+## 프로그램 버전
+
+- Node.js: 16.13.2
+
 ## 문서화 기록
 
 - [nvm, Node Version Manager](https://github.com/42openproject/whatdidyoueat/wiki/nvm,-Node-Version-Manager)
