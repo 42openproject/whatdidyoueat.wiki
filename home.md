@@ -1,5 +1,14 @@
 파편회된 지식을 잘 문서화하고 공유하려고 노력하는 wiki입니다.
 
+# Service Architecture and Programs
+
+1. Server: AWS EC2
+2. OS: Ubuntu 20.04.4 LTS
+4. Node.js: 16.14.2
+5. npm@8.5.0
+6. yarn 1.22.18
+7. pm2@5.2.0
+
 ## 회의록
 |1단계|2단계|3단계|
 |----|----|----|
@@ -17,10 +26,6 @@
 ## 멘토링
 
 - [멘토링 기록](https://github.com/42openproject/whatdidyoueat/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EA%B8%B0%EB%A1%9D)
-
-## 프로그램 버전
-
-- Node.js: 16.13.2
 
 ## 문서화 기록
 
