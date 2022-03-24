@@ -28,6 +28,7 @@
 ### Way
 
 - [참고할 만한 사이트 링크](https://github.com/42openproject/whatdidyoueat/wiki/%EC%B0%B8%EA%B3%A0%ED%95%A0-%EB%A7%8C%ED%95%9C-%EC%82%AC%EC%9D%B4%ED%8A%B8)
+- [스키마 디자인하기](https://github.com/42openproject/whatdidyoueat/wiki/Schema-Design)
 - [백엔드 서버 조작법](https://github.com/42openproject/whatdidyoueat/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%84%9C%EB%B2%84-%EC%A1%B0%EC%9E%91%EB%B2%95)
 - [React를 AWS로 배포하는법
 ](https://github.com/42openproject/whatdidyoueat/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%B0%B0%ED%8F%AC%EB%B0%A9%EB%B2%95)
