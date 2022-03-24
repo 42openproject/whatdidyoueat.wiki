@@ -42,7 +42,7 @@
 3. NodeJS Process Manager: [pm2](https://pm2.keymetrics.io/)@5.2.0
 4. NodeJS Tool: [nodemon](https://nodemon.io/)@2.0.15
 5. Linting: [ESLint]()@^7.32.0 and [Prettier]()@^2.4.1
-6. Testing: [Jest]() and [SuperTest]()
+6. Testing: [Jest]()@^27.5.1 and [SuperTest]()@^6.2.2
 
 # Frontend Packages
 
