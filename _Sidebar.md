@@ -14,15 +14,15 @@
 - [/login/google](https://github.com/42openproject/whatdidyoueat/wiki/API_login_google)
 - [/users/nickname](https://github.com/42openproject/whatdidyoueat/wiki/API_users_nickname)
 - [/users/nickname/check/:id](https://github.com/42openproject/whatdidyoueat/wiki/API_users_nickname_check_id)
-- [/posts/:id](https://github.com/42openproject/whatdidyoueat/wiki/API_posts_id)
-- [/calendar/:id](https://github.com/42openproject/whatdidyoueat/wiki/API_calendar_id)
-- [/follow/main](https://github.com/42openproject/whatdidyoueat/wiki/API_follow_main)
-- [/titles/:id](https://github.com/42openproject/whatdidyoueat/wiki/API_titles_id)
-- [/explore](https://github.com/42openproject/whatdidyoueat/wiki/API_explore)
-- [/follow/count/:id](https://github.com/42openproject/whatdidyoueat/wiki/API_follow_count_id)
 - [/users/:id/tag](https://github.com/42openproject/whatdidyoueat/wiki/API_users_id_tag)
 - [/users/:id/tag/:tagId](https://github.com/42openproject/whatdidyoueat/wiki/API_user_id_tag_tagid)
 - [/users/:id/profileImg](https://github.com/42openproject/whatdidyoueat/wiki/API_user_id_profileImg)
+- [/posts/:id](https://github.com/42openproject/whatdidyoueat/wiki/API_posts_id)
+- [/calendar/:id](https://github.com/42openproject/whatdidyoueat/wiki/API_calendar_id)
+- [/follow/count/:id](https://github.com/42openproject/whatdidyoueat/wiki/API_follow_count_id)
+- [/follow/main](https://github.com/42openproject/whatdidyoueat/wiki/API_follow_main)
+- [/titles/:id](https://github.com/42openproject/whatdidyoueat/wiki/API_titles_id)
+- [/explore](https://github.com/42openproject/whatdidyoueat/wiki/API_explore)
 
 ***
 
