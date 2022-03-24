@@ -27,3 +27,24 @@
   "message": "str"
 }
 ```
+
+### post
+
+- parameters
+
+```json
+{
+  "googleId": "str",
+  "textContent": "str",
+  "tagArr": ["str", "..."]
+}
+```
+
+- response
+
+```json
+{
+  "success": "bool",
+  "message": "str"
+}
+```
