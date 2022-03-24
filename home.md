@@ -48,7 +48,7 @@
 
 ## devDependencies
 
-- json-server
+- [json-server](https://github.com/42openproject/whatdidyoueat/wiki/json-server-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 # Backend Packages
 
@@ -120,3 +120,6 @@
 - git
 - github
 - web socket
+- [nvm, Node Version Manager](https://github.com/42openproject/whatdidyoueat/wiki/nvm,-Node-Version-Manager)
+- [cURL](https://github.com/42openproject/whatdidyoueat/wiki/cURL)
+- [Lint](https://github.com/42openproject/whatdidyoueat/wiki/Lint)
