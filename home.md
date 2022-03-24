@@ -1,14 +1,14 @@
-파편회된 지식을 잘 문서화하고 공유하려고 노력하는 wiki입니다.
+# Service Architecture
 
-# Service Architecture and Programs
+- Server: AWS EC2
+- OS: Ubuntu 20.04.4 LTS
 
-1. Server: AWS EC2
-2. OS: Ubuntu 20.04.4 LTS
-4. Node.js: 16.14.2
-5. npm@8.5.0
-6. yarn@1.22.18
-7. pm2@5.2.0
-8. nodemon@2.0.15
+## Programs
+
+- JavaScript Runtime: Node.js@16.14.2
+- NodeJS Package Manager: npm@8.5.0, yarn@1.22.18
+- NodeJS Process Manager: [pm2@5.2.0](https://pm2.keymetrics.io/)
+- NodeJS Tool: [nodemon@2.0.15](https://nodemon.io/)
 
 ## Backend Packages
 
