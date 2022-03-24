@@ -140,7 +140,7 @@
 - [UML]()
 - [UI/UX]()
 - [ERD]()
-- [[Schema design](https://github.com/42openproject/whatdidyoueat/wiki/Schema-Design)
+- [Schema design](https://github.com/42openproject/whatdidyoueat/wiki/Schema-Design)
 - [Jira]()
 - [kanban]()
 - [scrum]()
