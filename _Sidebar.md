@@ -12,6 +12,19 @@
 ### API
 
 - [API](https://github.com/42openproject/whatdidyoueat/wiki/API-%EB%AC%B8%EC%84%9C) 
+- [/login/google]()
+- [/users/nickname]()
+- [/users/nickname/check/:id]()
+- [/posts/:id]()
+- [/calendar/:id]()
+- [/follow/main]()
+- [/titles/:id]()
+- [/posts/:id]()
+- [/explore]()
+- [/follow/count/:id]()
+- [/users/:id/tag]()
+- [/users/:id/tag/:tagId]()
+- [/users/:id/profileImg]()
 
 ***
 
