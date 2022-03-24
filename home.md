@@ -47,6 +47,7 @@
 ## dependencies
 
 - [react-router-dom](https://github.com/42openproject/whatdidyoueat/wiki/react-router-dom)
+- [sentry](https://github.com/42openproject/whatdidyoueat/wiki/sentry)
 
 ## devDependencies
 
