@@ -4,6 +4,7 @@
 - [백엔드 서버 조작법](https://github.com/42openproject/whatdidyoueat/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%84%9C%EB%B2%84-%EC%A1%B0%EC%9E%91%EB%B2%95)
 - [Express Boilerplate](https://github.com/hagopj13/node-express-boilerplate)
 - [NodeJS Boilerplate](https://github.com/hokim2407/boilerplate_nodejs)
+- [42gifty](https://github.com/42seoul-gifty/backend-hokim)
 
 ### About
 
