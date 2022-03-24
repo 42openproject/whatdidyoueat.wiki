@@ -46,43 +46,66 @@
 
 ## dependencies
 
+- [@testing-library-json-dom]()
+- [@testing-library-react]()
+- [@testing-library-user-event]()
+- [axios]()
+- [dayjs]()
+- [json-server]()
+- [react]()
+- [react-calendar]()
+- [react-dom]()
+- [react-google-login]()
+- [react-icons]()
+- [react-kakao-login]()
 - [react-router-dom](https://github.com/42openproject/whatdidyoueat/wiki/react-router-dom)
-- [sentry](https://github.com/42openproject/whatdidyoueat/wiki/sentry)
+- [react-scripts]()
+- [styled-components]()
+- [web-vitals]()
 
 ## devDependencies
 
+- [concurrently]()
+- [eslint]()
+- [eslint-config-airbnb-base]()
+- [eslint-config-prettier]()
+- [eslint-plugin-import]()
+- [eslint-plugin-prettier]()
+- [eslint-plugin-react]()
+- [prettier]()
+- [sentry](https://github.com/42openproject/whatdidyoueat/wiki/sentry)
 - [json-server](https://github.com/42openproject/whatdidyoueat/wiki/json-server-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 # Backend Packages
 
 ## dependencies
 
-- aws-sdk
-- axios
-- cookie-parser
-- cors
-- debug
-- dotenv
-- express
-- formidable
-- fs
-- jest
-- jsonwebtoken
-- morgan
+- [aws-sdk]()
+- [axios]()
+- [cookie-parser]()
+- [cors]()
+- [debug]()
+- [dotenv]()
+- [express]()
+- [formidable]()
+- [fs]()
+- [jest]()
+- [jsonwebtoken]()
+- [morgan]()
 - [multer](https://github.com/42openproject/whatdidyoueat/wiki/multer)
-- multer-s3
-- mysql2
-- node-mocks-http
-- openapi-types
-- path
-- sequelize
-- supertest
-- yamljs
+- [multer-s3]()
+- [mysql2]()
+- [node-mocks-http
+- [openapi-types]()
+- [path]()
+- [sequelize]()
+- [supertest]()
+- [yamljs]()
 
 ## devDependencies
 
-- swagger-jsdoc
-- swagger-ui-express
+- [swagger-jsdoc]()
+- [swagger-ui-express]()
 
 # Keywords
 
