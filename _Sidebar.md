@@ -32,7 +32,6 @@
 
 ### Way
 
-- [스키마 디자인하기](https://github.com/42openproject/whatdidyoueat/wiki/Schema-Design)
 - [React를 AWS로 배포하는법
 ](https://github.com/42openproject/whatdidyoueat/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%B0%B0%ED%8F%AC%EB%B0%A9%EB%B2%95)
 - [MySQL, Sequelize 시간 설정](https://github.com/42openproject/whatdidyoueat/wiki/MySQL,-Sequelize-%EC%8B%9C%EA%B0%84-%EC%84%A4%EC%A0%95)
