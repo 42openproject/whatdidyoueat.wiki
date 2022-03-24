@@ -6,8 +6,9 @@
 2. OS: Ubuntu 20.04.4 LTS
 4. Node.js: 16.14.2
 5. npm@8.5.0
-6. yarn 1.22.18
+6. yarn@1.22.18
 7. pm2@5.2.0
+8. nodemon@2.0.15
 
 ## Backend Packages
 
