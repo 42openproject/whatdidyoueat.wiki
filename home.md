@@ -41,7 +41,8 @@
 2. NodeJS Package Manager: [npm]()@8.5.0 and [yarn]()@1.22.18
 3. NodeJS Process Manager: [pm2](https://pm2.keymetrics.io/)@5.2.0
 4. NodeJS Tool: [nodemon](https://nodemon.io/)@2.0.15
-5. Linting: [eslint]()@^7.32.0 and [prettier]()@^2.4.1
+5. Linting: [ESLint]()@^7.32.0 and [Prettier]()@^2.4.1
+6. Testing: [Jest]() and [SuperTest]()
 
 # Frontend Packages
 
