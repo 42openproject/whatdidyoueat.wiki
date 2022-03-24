@@ -48,6 +48,8 @@
 
 ## devDependencies
 
+- json-server
+
 # Backend Packages
 
 ## dependencies
