@@ -46,6 +46,8 @@
 
 ## dependencies
 
+- [react-router-dom](https://github.com/42openproject/whatdidyoueat/wiki/react-router-dom)
+
 ## devDependencies
 
 - [json-server](https://github.com/42openproject/whatdidyoueat/wiki/json-server-%EC%82%AC%EC%9A%A9%EB%B2%95)
@@ -66,7 +68,7 @@
 - jest
 - jsonwebtoken
 - morgan
-- multer
+- [multer](https://github.com/42openproject/whatdidyoueat/wiki/multer)
 - multer-s3
 - mysql2
 - node-mocks-http
