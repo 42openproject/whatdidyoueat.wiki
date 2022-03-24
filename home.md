@@ -9,6 +9,37 @@
 6. yarn 1.22.18
 7. pm2@5.2.0
 
+## Backend Packages
+
+### dependencies
+
+- aws-sdk
+- axios
+- cookie-parser
+- cors
+- debug
+- dotenv
+- express
+- formidable
+- fs
+- jest
+- jsonwebtoken
+- morgan
+- multer
+- multer-s3
+- mysql2
+- node-mocks-http
+- openapi-types
+- path
+- sequelize
+- supertest
+- yamljs
+
+### devDependencies
+
+- swagger-jsdoc
+- swagger-ui-express
+
 ## 회의록
 |1단계|2단계|3단계|
 |----|----|----|
