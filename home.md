@@ -90,7 +90,6 @@
 - [express]()
 - [formidable]()
 - [fs]()
-- [jest]()
 - [jsonwebtoken]()
 - [morgan]()
 - [multer](https://github.com/42openproject/whatdidyoueat/wiki/multer)
@@ -100,11 +99,14 @@
 - [openapi-types]()
 - [path]()
 - [sequelize]()
-- [supertest]()
 - [yamljs]()
 
 ## devDependencies
 
+- [eslint]()
+- [jest]()
+- [prettier]()
+- [supertest]()
 - [swagger-jsdoc]()
 - [swagger-ui-express]()
 
