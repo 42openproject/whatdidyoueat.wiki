@@ -58,12 +58,3 @@
 ## 멘토링
 
 - [멘토링 기록](https://github.com/42openproject/whatdidyoueat/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EA%B8%B0%EB%A1%9D)
-
-## 문서화 기록
-
-- [nvm, Node Version Manager](https://github.com/42openproject/whatdidyoueat/wiki/nvm,-Node-Version-Manager)
-- [React를 AWS로 배포하는법
-](https://github.com/42openproject/whatdidyoueat/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%B0%B0%ED%8F%AC%EB%B0%A9%EB%B2%95)
-- [cURL](https://github.com/42openproject/whatdidyoueat/wiki/cURL)
-- [Lint](https://github.com/42openproject/whatdidyoueat/wiki/Lint)
-- [MySQL, Sequelize 시간 설정](https://github.com/42openproject/whatdidyoueat/wiki/MySQL,-Sequelize-%EC%8B%9C%EA%B0%84-%EC%84%A4%EC%A0%95)
