@@ -116,14 +116,14 @@
 
 ### CSS
 
-- [farmer]()
+- [farmer](https://github.com/42openproject/whatdidyoueat/wiki/farmer)
 
 ### JavaScript
 
 ### React
 
 - [react-router-dom](https://github.com/42openproject/whatdidyoueat/wiki/react-router-dom)
-- [reacit-icons]()
+- [react-icons](https://github.com/42openproject/whatdidyoueat/wiki/react-icons)
 - [Socket.IO]()
 
 ## Backend
