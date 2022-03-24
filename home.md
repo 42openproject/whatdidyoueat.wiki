@@ -95,7 +95,7 @@
 - [multer](https://github.com/42openproject/whatdidyoueat/wiki/multer)
 - [multer-s3]()
 - [mysql2]()
-- [node-mocks-http
+- [node-mocks-http]()
 - [openapi-types]()
 - [path]()
 - [sequelize]()
@@ -127,25 +127,25 @@
 
 ## Backend
 
-- Node.js
-- Express
-- AWS EC2
-- AWS Route53
-- AWS S3
-- CloudFront
+- [Node.js]()
+- [Express]()
+- [AWS EC2]()
+- [AWS Route53]()
+- [AWS S3]()
+- [CloudFront]()
 
 ## Etc
 
-- UML
-- UI/UX
-- ERD
-- [Schema design](https://github.com/42openproject/whatdidyoueat/wiki/Schema-Design)
-- Jira
-- kanban
-- scrum
-- git
-- github
-- web socket
+- [UML]()
+- [UI/UX]()
+- [ERD]()
+- [[Schema design](https://github.com/42openproject/whatdidyoueat/wiki/Schema-Design)
+- [Jira]()
+- [kanban]()
+- [scrum]()
+- [git]()
+- [github]()
+- [web socket]()
 - [nvm, Node Version Manager](https://github.com/42openproject/whatdidyoueat/wiki/nvm,-Node-Version-Manager)
 - [cURL](https://github.com/42openproject/whatdidyoueat/wiki/cURL)
 - [Lint](https://github.com/42openproject/whatdidyoueat/wiki/Lint)
