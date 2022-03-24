@@ -37,10 +37,11 @@
 
 # Programs
 
-- JavaScript Runtime: Node.js@16.14.2
-- NodeJS Package Manager: npm@8.5.0, yarn@1.22.18
-- NodeJS Process Manager: [pm2@5.2.0](https://pm2.keymetrics.io/)
-- NodeJS Tool: [nodemon@2.0.15](https://nodemon.io/)
+1. JavaScript Runtime: [Node.js]()@16.14.2
+2. NodeJS Package Manager: [npm]()@8.5.0 and [yarn]()@1.22.18
+3. NodeJS Process Manager: [pm2](https://pm2.keymetrics.io/)@5.2.0
+4. NodeJS Tool: [nodemon](https://nodemon.io/)@2.0.15
+5. Linting: [eslint]()@^7.32.0 and [prettier]()@^2.4.1
 
 # Frontend Packages
 
