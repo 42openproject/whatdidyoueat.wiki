@@ -37,12 +37,12 @@
 
 # Programs
 
-1. JavaScript Runtime: [Node.js]()^16.14.2
-2. NodeJS Package Manager: [npm]()^8.5.0 and [yarn]()^1.22.18
-3. NodeJS Process Manager: [pm2](https://pm2.keymetrics.io/)^5.2.0
-4. NodeJS Tool: [nodemon](https://nodemon.io/)^2.0.15
-5. Linting: [ESLint]()^7.32.0 and [Prettier]()^2.4.1
-6. Testing: [Jest]()^27.5.1 and [SuperTest]()^6.2.2
+1. JavaScript Runtime: [Node.js]() v16.14.2
+2. NodeJS Package Manager: [npm]() v8.5.0 and [yarn]() v1.22.18
+3. NodeJS Process Manager: [pm2](https://pm2.keymetrics.io/) v5.2.0
+4. NodeJS Tool: [nodemon](https://nodemon.io/) v2.0.15
+5. Linting: [ESLint]() v7.32.0 and [Prettier]() v2.4.1
+6. Testing: [Jest]() v27.5.1 and [SuperTest]() v6.2.2
 
 # Frontend Packages
 
